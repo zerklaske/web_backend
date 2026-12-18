@@ -1,0 +1,47 @@
+[
+  {
+    "id": "2c0a614f-0a1b-4b20-aad4-c0523d6708d7",
+    "title": "Introduction to Programming",
+    "instructor": "Aigerim Sadykova",
+    "level": "beginner",
+    "credits": 5,
+    "createdAt": "2026-12-15T09:00:00.000Z",
+    "updatedAt": "2026-12-15T09:00:00.000Z"
+  },
+  {
+    "id": "4cc7b7c1-86f2-4326-8474-72a44ffd46a4",
+    "title": "Web Technologies 2",
+    "instructor": "Daniyar Omarov",
+    "level": "intermediate",
+    "credits": 6,
+    "createdAt": "2026-12-15T09:05:00.000Z",
+    "updatedAt": "2026-12-15T09:05:00.000Z"
+  },
+  {
+    "id": "babc84b7-c5c7-4224-be98-d4127aafa1e9",
+    "title": "Databases",
+    "instructor": "Madina Zhumabekova",
+    "level": "intermediate",
+    "credits": 5,
+    "createdAt": "2026-12-15T09:10:00.000Z",
+    "updatedAt": "2026-12-15T09:10:00.000Z"
+  },
+  {
+    "id": "7658e1bb-d753-4ab9-ab48-7bb29ca54a1f",
+    "title": "Distributed Systems",
+    "instructor": "Yerlan Tokhtarov",
+    "level": "advanced",
+    "credits": 4,
+    "createdAt": "2026-12-15T09:15:00.000Z",
+    "updatedAt": "2026-12-15T09:15:00.000Z"
+  },
+  {
+    "id": "f3b3b75c-efdb-4f04-8e63-134744d448ab",
+    "title": "Academic English",
+    "instructor": "Sarah Collins",
+    "level": "beginner",
+    "credits": 3,
+    "createdAt": "2026-12-15T09:20:00.000Z",
+    "updatedAt": "2026-12-15T09:20:00.000Z"
+  }
+]
